@@ -1,0 +1,9 @@
+anthropic>=1.14
+pandas>=1.5
+numpy>=1.23
+scipy>=1.9
+statsmodels>=0.13.5
+matplotlib>=3.7
+plotly>=5.9
+streamlit>=1.40
+feedparser>=6.0

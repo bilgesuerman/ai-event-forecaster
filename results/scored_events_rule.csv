@@ -1,0 +1,49 @@
+date,headline,relevance,direction,magnitude,persistence_weeks,rationale,impact
+2018-08-10,US doubles steel and aluminium tariffs on Turkey amid the dispute over detained US pastor Andrew Brunson,0.8,lira_weakens,0.6,8,keyword rule,0.48
+2018-09-13,"Turkish central bank raises its policy rate from 17.75% to 24%, far above expectations",1.0,lira_strengthens,0.7,8,keyword rule,-0.7
+2019-07-06,President Erdogan dismisses central bank governor Murat Cetinkaya by decree,0.8,lira_weakens,0.6,8,keyword rule,0.48
+2019-07-25,Turkish central bank cuts its policy rate from 24% to 19.75%,1.0,lira_weakens,0.6,8,keyword rule,0.6
+2019-10-09,Turkey launches a military operation in northern Syria; US threatens sanctions,0.8,lira_weakens,0.6,8,keyword rule,0.48
+2020-03-11,WHO declares COVID-19 a pandemic; Turkey reports its first confirmed case,0.8,lira_weakens,0.6,8,keyword rule,0.48
+2020-11-07,Central bank governor Murat Uysal is replaced by former finance minister Naci Agbal; finance minister Berat Albayrak resigns the next day,0.8,lira_weakens,0.6,8,keyword rule,0.48
+2020-11-19,Turkish central bank raises its policy rate from 10.25% to 15%,1.0,lira_strengthens,0.5,8,keyword rule,-0.5
+2021-03-18,Turkish central bank raises its policy rate from 17% to 19%,1.0,lira_strengthens,0.5,8,keyword rule,-0.5
+2021-03-20,"Erdogan dismisses central bank governor Naci Agbal and appoints Sahap Kavcioglu, a critic of high interest rates",0.8,lira_weakens,0.6,8,keyword rule,0.48
+2021-09-23,Turkish central bank unexpectedly cuts its policy rate from 19% to 18% despite inflation near 20%,1.0,lira_weakens,0.8,8,keyword rule,0.8
+2021-10-21,Turkish central bank cuts its policy rate from 18% to 16%,1.0,lira_weakens,0.6,8,keyword rule,0.6
+2021-11-18,Turkish central bank cuts its policy rate from 16% to 15%,1.0,lira_weakens,0.6,8,keyword rule,0.6
+2021-11-22,"Erdogan defends rate cuts, calling the policy an economic war of independence",1.0,lira_weakens,0.6,8,keyword rule,0.6
+2021-12-16,Turkish central bank cuts its policy rate from 15% to 14%,1.0,lira_weakens,0.6,8,keyword rule,0.6
+2021-12-20,Government announces FX-protected lira deposit scheme (KKM) that compensates savers for currency depreciation,0.8,lira_strengthens,0.5,8,keyword rule,-0.4
+2022-02-24,Russia invades Ukraine; energy and commodity prices spike,0.8,lira_weakens,0.6,8,keyword rule,0.48
+2022-08-18,Turkish central bank surprises markets by cutting its policy rate from 14% to 13% with inflation near 80%,1.0,lira_weakens,0.8,8,keyword rule,0.8
+2022-09-22,Turkish central bank cuts its policy rate from 13% to 12%,1.0,lira_weakens,0.6,8,keyword rule,0.6
+2022-10-20,Turkish central bank cuts its policy rate from 12% to 10.5%,1.0,lira_weakens,0.6,8,keyword rule,0.6
+2022-11-24,Turkish central bank cuts its policy rate from 10.5% to 9%,1.0,lira_weakens,0.6,8,keyword rule,0.6
+2023-02-06,"Two major earthquakes strike southern Turkey, causing massive loss of life and damage",0.8,lira_weakens,0.6,8,keyword rule,0.48
+2023-02-23,Turkish central bank cuts its policy rate from 9% to 8.5% after the earthquakes,1.0,lira_weakens,0.6,8,keyword rule,0.6
+2023-05-28,Erdogan wins the presidential run-off election,0.2,neutral,0.0,8,keyword rule,0.0
+2023-06-03,"Mehmet Simsek, a market-friendly former economy chief, is appointed finance minister",0.8,lira_strengthens,0.5,8,keyword rule,-0.4
+2023-06-09,Hafize Gaye Erkan is appointed central bank governor,0.2,neutral,0.0,8,keyword rule,0.0
+2023-06-22,"Turkish central bank raises its policy rate from 8.5% to 15%, less than markets expected; lira slides",1.0,lira_strengthens,0.5,8,keyword rule,-0.5
+2023-07-20,Turkish central bank raises its policy rate from 15% to 17.5%,1.0,lira_strengthens,0.5,8,keyword rule,-0.5
+2023-08-24,"Turkish central bank raises its policy rate from 17.5% to 25%, a much larger hike than expected",1.0,lira_strengthens,0.7,8,keyword rule,-0.7
+2023-09-21,Turkish central bank raises its policy rate from 25% to 30%,1.0,lira_strengthens,0.5,8,keyword rule,-0.5
+2023-10-26,Turkish central bank raises its policy rate from 30% to 35%,1.0,lira_strengthens,0.5,8,keyword rule,-0.5
+2023-11-23,Turkish central bank raises its policy rate from 35% to 40%,1.0,lira_strengthens,0.5,8,keyword rule,-0.5
+2023-12-21,Turkish central bank raises its policy rate from 40% to 42.5%,1.0,lira_strengthens,0.5,8,keyword rule,-0.5
+2024-01-25,Turkish central bank raises its policy rate from 42.5% to 45% and signals the end of the tightening cycle,1.0,lira_strengthens,0.5,8,keyword rule,-0.5
+2024-02-03,Central bank governor Hafize Gaye Erkan resigns; deputy Fatih Karahan is appointed governor,0.8,lira_weakens,0.6,8,keyword rule,0.48
+2024-03-21,Turkish central bank surprises with a hike from 45% to 50% ahead of local elections,0.2,neutral,0.2,8,keyword rule,0.0
+2024-03-31,Opposition CHP wins major cities in Turkish local elections,0.2,neutral,0.0,8,keyword rule,0.0
+2024-06-28,FATF removes Turkey from its grey list of jurisdictions under increased monitoring,0.8,lira_strengthens,0.5,8,keyword rule,-0.4
+2024-12-26,"Turkish central bank starts easing, cutting its policy rate from 50% to 47.5%",1.0,lira_weakens,0.6,8,keyword rule,0.6
+2025-01-23,Turkish central bank cuts its policy rate from 47.5% to 45%,1.0,lira_weakens,0.6,8,keyword rule,0.6
+2025-03-06,Turkish central bank cuts its policy rate from 45% to 42.5%,1.0,lira_weakens,0.6,8,keyword rule,0.6
+2025-03-19,"Istanbul mayor Ekrem Imamoglu, Erdogan's main rival, is detained; lira plunges to a record low and protests begin",0.8,lira_weakens,0.6,8,keyword rule,0.48
+2025-03-20,"Turkish central bank holds an emergency meeting and raises the overnight lending rate to 46%, selling reserves to defend the lira",1.0,lira_strengthens,0.5,8,keyword rule,-0.5
+2025-04-02,"US announces sweeping global tariffs, triggering a selloff in global markets",0.8,lira_weakens,0.6,8,keyword rule,0.48
+2025-04-17,Turkish central bank raises its policy rate from 42.5% to 46%,1.0,lira_strengthens,0.5,8,keyword rule,-0.5
+2025-07-24,"Turkish central bank resumes easing, cutting its policy rate from 46% to 43%",1.0,lira_weakens,0.6,8,keyword rule,0.6
+2025-09-11,Turkish central bank cuts its policy rate from 43% to 40.5%,1.0,lira_weakens,0.6,8,keyword rule,0.6
+2025-10-23,Turkish central bank cuts its policy rate from 40.5% to 39.5%,1.0,lira_weakens,0.6,8,keyword rule,0.6
